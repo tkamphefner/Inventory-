@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "CellarTrack",
+    "slug": "CellarTrack",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#5B50D6"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.cellartrack.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "CellarTrack needs camera access to scan barcodes on bottles."
+      }
+    },
+    "android": {
+      "package": "com.cellartrack.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#5B50D6",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": ["CAMERA"]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "CellarTrack needs camera access to scan barcodes."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "your-eas-project-id"
+      }
+    }
+  }
+}
